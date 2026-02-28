@@ -1,0 +1,8 @@
+bR,bH,bB,bP,bK,bP,bP,bR,
+bP,bP,bP,bP,bP,bP,bP,bP,
+ -, -, -, -, -, -, -, -,
+ -, -, -, -, -, -, -, -,
+ -, -, -, -, -, -, -, -,
+ -, -, -, -, -, -, -, -,
+wP,wP,wP,wP,wP,wP,wP,wP,
+wR,wH,wB,wQ,wK,wB,wH,wR,
